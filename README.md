@@ -1,6 +1,6 @@
 Here's just the README content to copy and paste:
 
-```markdown
+
 # CacheForge: LLM-Guided Cache Replacement Policy Discovery
 
 **CSC 491: Generative AI for Systems (Fall 2025)**  
